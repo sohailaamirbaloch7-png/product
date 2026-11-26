@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Belleville Dental</title>
+
+    <!-- CSS FILE -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">BELLEVILLE DENTAL</div>
+
+    <button class="header-cart" id="cartCount">
+        🛒 Cart (0)
+    </button>
+</header>
+
+<!-- SUCCESS POPUP -->
+
+<div class="toast" id="toast">
+    ✓ Product added to cart successfully!
+</div>
+
+<!-- PRODUCT PAGE -->
+
+<main id="productPage">
+
+    <section class="hero">
+        <h1>Our <span>Products</span></h1>
+        <p>Discover Our Exclusive Collection</p>
+    </section>
+
+    <section class="products" id="productsContainer">
+    </section>
+
+</main>
+
+<!-- CHECKOUT PAGE -->
+
+<main id="checkoutPage" class="hidden">
+
+    <section class="checkout-container">
+
+        <button class="back-btn" id="backBtn">
+            ← Back To Products
+        </button>
+
+        <h1>Checkout <span>Information</span></h1>
+
+        <p class="checkout-subtitle">
+            Complete your information to place your order.
+        </p>
+
+        <div class="checkout-grid">
+
+            <div class="checkout-form">
+
+                <h2>Customer Information</h2>
+
+                <form id="checkoutForm">
+
+                    <label>Full Name</label>
+                    <input type="text" id="customerName"
+                    placeholder="Enter your full name" required>
+
+                    <label>Phone Number</label>
+                    <input type="tel" id="customerPhone"
+                    placeholder="03XXXXXXXXX" required>
+
+                    <label>Email Address</label>
+                    <input type="email" id="customerEmail"
+                    placeholder="Enter your email" required>
+
+                    <label>Complete Address</label>
+                    <textarea id="customerAddress"
+                    placeholder="House, Street, City, Area" required></textarea>
+
+                    <label>Payment Method</label>
+
+                    <select id="paymentMethod" required>
+                        <option value="">Select Payment Method</option>
+                        <option value="Cash on Delivery">Cash on Delivery</option>
+                        <option value="Bank Transfer">Bank Transfer</option>
+                    </select>
+
+                    <button type="submit" class="place-order">
+                        Place Order
+                    </button>
+
+                </form>
+
+            </div>
+
+            <div class="order-summary">
+
+                <h2>Your Order</h2>
+
+                <div id="orderItems"></div>
+
+                <div class="total">
+                    <span>Total Amount:</span>
+                    <strong id="totalPrice">Rs. 0</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    © 2026 Belleville Dental. All Rights Reserved.
+</footer>
+
+<!-- JAVASCRIPT FILE -->
+<script src="./scriptt.js"></script>
+
+</body>
+</html>
